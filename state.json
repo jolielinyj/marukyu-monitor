@@ -1,0 +1,25 @@
+{
+  "items": {
+    "1171020c1": {
+      "last_valid_status": "UNKNOWN",
+      "last_notified_in_stock": false,
+      "consecutive_unknown_days": 0,
+      "last_error_date": null,
+      "last_error_notified_date": null
+    },
+    "11a1040c1": {
+      "last_valid_status": "UNKNOWN",
+      "last_notified_in_stock": false,
+      "consecutive_unknown_days": 0,
+      "last_error_date": null,
+      "last_error_notified_date": null
+    },
+    "1191040c1": {
+      "last_valid_status": "UNKNOWN",
+      "last_notified_in_stock": false,
+      "consecutive_unknown_days": 0,
+      "last_error_date": null,
+      "last_error_notified_date": null
+    }
+  }
+}
